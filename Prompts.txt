@@ -1,0 +1,2 @@
+Stub out a app that allows me to edit a list of cards with attributes like Set, Number, Name, Type. It should have a list panel on the left to select the card to edit/view, a Main panel in the middle with editable fields for each value, and a panel to the right that will render the card as a preview.
+
