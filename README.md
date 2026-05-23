@@ -1,0 +1,1 @@
+# astraincognita.cardeditor
