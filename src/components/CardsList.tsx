@@ -19,9 +19,7 @@ export default function CardsList({ cards, selectedId, onSelect, onAdd, onDelete
     <aside className="panel list-panel">
       <div className="panel-header">
         <h3>Cards</h3>
-        <div>
-          <button onClick={onAdd} className="btn small">+ Add</button>
-        </div>
+        <button onClick={onAdd} className="btn small">+ Add</button>
       </div>
       <ul className="cards-list">
         {cards.map((c) => (

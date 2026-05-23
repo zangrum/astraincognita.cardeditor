@@ -184,11 +184,55 @@
 }
 
 /* Card editor app styles */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border, #e6e6e6);
+  background: var(--surface, #fafafa);
+}
+
+.app-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.compass-icon {
+  width: 34px;
+  height: 34px;
+  color: var(--accent, #0077ff);
+}
+
+.app-title {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.app-subtitle {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 .card-editor-app {
   display: grid;
   grid-template-columns: 260px 1fr 360px;
   gap: 16px;
-  height: calc(100vh - 40px);
+  flex: 1;
   padding: 16px;
   box-sizing: border-box;
 }
@@ -227,6 +271,16 @@
   background: rgba(0,0,0,0.04);
 }
 
+.toolbar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.toolbar .btn {
+  white-space: nowrap;
+}
+
 .field {
   display: flex;
   flex-direction: column;
@@ -261,9 +315,19 @@
 .btn {
   padding: 6px 10px;
   border-radius: 6px;
-  border: none;
-  background: #eee;
+  border: 1px solid transparent;
+  background: #1f4d8b;
+  color: #fff;
+  font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background: #163d6b;
+  outline: none;
+  border-color: #0f2c53;
 }
 
 .btn.small { padding: 4px 8px }
