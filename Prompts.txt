@@ -1,2 +1,11 @@
 Stub out a app that allows me to edit a list of cards with attributes like Set, Number, Name, Type. It should have a list panel on the left to select the card to edit/view, a Main panel in the middle with editable fields for each value, and a panel to the right that will render the card as a preview.
 
+Nothing rendered
+
+add persistance to a local file and an export
+
+Move the import and export functionality to a tool bar above the 3 panes.  Put the Name "Astra Incognita Card Editor" with a compass rose svg icon.  Put the import export buttons on the right hand side of the tool bar.
+
+Change the buttons to have more contrast I cannot see the text on them.
+
+Change Set and Type to Dropdowns populated from lists
